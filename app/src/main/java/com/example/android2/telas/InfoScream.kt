@@ -20,11 +20,11 @@ import com.example.android2.R
 @Composable
 fun InfoScream() {
 
-    AsyncImage(
-        model = R.drawable.florest,
+    /*AsyncImage(
+        model = R.drawable.florest
         contentDescription = "Vish",
         modifier = Modifier.size(200.dp),
-        contentScale = ContentScale.Crop)
+        contentScale = ContentScale.Crop)*/
     Text(
         text = "Ricardo Schultz",
         fontSize = 26.sp,

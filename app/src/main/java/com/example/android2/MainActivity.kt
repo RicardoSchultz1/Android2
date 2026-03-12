@@ -29,6 +29,7 @@ import com.example.android2.telas.att2
 import com.example.android2.telas.Att3
 import com.example.android2.telas.Att4
 import com.example.android2.telas.Att5
+import com.example.android2.telas.Att6
 import com.example.android2.ui.theme.Android2Theme
 import kotlinx.coroutines.delay
 
@@ -52,9 +53,14 @@ class MainActivity : ComponentActivity() {
                     //Chama Atividade 3
                     //Att3()
 
-                    //Chama Atividade 5
-                    Att5()
+                    //Chama Atividade 4
+                    //Att6()
 
+                    //Chama Atividade 5
+                    //Att5()
+
+                    //Chama Atividade 6
+                    Att7()
                     //Chama Atividade 7
                     //Att4()
 
