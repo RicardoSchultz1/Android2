@@ -1,6 +1,5 @@
 package com.example.android2.telas
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -19,8 +18,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
+import coil.compose.AsyncImage
 import com.example.android2.R
 
 @Composable
@@ -91,8 +90,8 @@ fun Att3Field(paddingValues: PaddingValues) {
                 verticalArrangement = Arrangement.Center
             ) {
                 Text("Woman")
-                Image(
-                    painter = painterResource(id = R.drawable.sapate),
+                AsyncImage(
+                    model = R.drawable.sapate,
                     contentDescription = "Vish",
                     modifier = Modifier.size(100.dp),
                     contentScale = ContentScale.Crop
@@ -107,8 +106,8 @@ fun Att3Field(paddingValues: PaddingValues) {
                 verticalArrangement = Arrangement.Center
             ) {
                 Text("Man")
-                Image(
-                    painter = painterResource(id = R.drawable.gravata),
+                AsyncImage(
+                    model = R.drawable.gravata,
                     contentDescription = "Vish",
                     modifier = Modifier.size(100.dp),
                     contentScale = ContentScale.Crop
@@ -128,8 +127,8 @@ fun Att3Field(paddingValues: PaddingValues) {
                 verticalArrangement = Arrangement.Center
             ) {
                 Text("Baby")
-                Image(
-                    painter = painterResource(id = R.drawable.chupeta),
+                AsyncImage(
+                    model = R.drawable.chupeta,
                     contentDescription = "Vish",
                     modifier = Modifier.size(100.dp),
                     contentScale = ContentScale.Crop
@@ -144,8 +143,8 @@ fun Att3Field(paddingValues: PaddingValues) {
                 verticalArrangement = Arrangement.Center
             ) {
                 Text("Travel")
-                Image(
-                    painter = painterResource(id = R.drawable.plane),
+                AsyncImage(
+                    model = R.drawable.plane,
                     contentDescription = "Vish",
                     modifier = Modifier.size(100.dp),
                     contentScale = ContentScale.Crop
@@ -165,8 +164,8 @@ fun Att3Field(paddingValues: PaddingValues) {
                 verticalArrangement = Arrangement.Center
             ) {
                 Text("Woman")
-                Image(
-                    painter = painterResource(id = R.drawable.sapate),
+                AsyncImage(
+                    model = R.drawable.sapate,
                     contentDescription = "Vish",
                     modifier = Modifier.size(100.dp),
                     contentScale = ContentScale.Crop
@@ -181,8 +180,8 @@ fun Att3Field(paddingValues: PaddingValues) {
                 verticalArrangement = Arrangement.Center
             ) {
                 Text("Man")
-                Image(
-                    painter = painterResource(id = R.drawable.gravata),
+                AsyncImage(
+                    model = R.drawable.gravata,
                     contentDescription = "Vish",
                     modifier = Modifier.size(100.dp),
                     contentScale = ContentScale.Crop
